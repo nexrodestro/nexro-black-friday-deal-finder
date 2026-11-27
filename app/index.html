@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexro Deal Radar — Real Black Friday 2026 Deals, Checked</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday 2026 deals, each checked live on 27 Nov 2026 with sale price, usual price and an honest really-a-deal verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <p class="eyebrow">BLACK FRIDAY 2026 &middot; CYBER MONDAY 30 NOV</p>
+    <h1><a href="#/">Nexro Deal Radar</a></h1>
+    <p class="tagline">Real deals, checked live — with an honest verdict on whether each one is really a deal.</p>
+  </div>
+</header>
+<section class="controls" aria-label="Search and filter deals">
+  <div class="controls-inner">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;Dyson&rdquo;, &ldquo;LEGO&rdquo;&hellip;" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="category"></select>
+    </label>
+    <label>Store
+      <select id="store"></select>
+    </label>
+    <label>Verdict
+      <select id="verdict"></select>
+    </label>
+    <label>Min. discount
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="biggest-percent">Biggest % off</option>
+        <option value="biggest-saving">Biggest $ saving</option>
+        <option value="new-low-first">New lows first</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+      </select>
+    </label>
+    <button id="clear-filters" type="button">Clear filters</button>
+  </div>
+  <p id="count-line" class="count-line" aria-live="polite"></p>
+</section>
+<main id="app"></main>
+<footer class="site-footer">
+  <p><strong>How these deals were checked.</strong> Every price on this board was read on 27 Nov 2026 at the store named on the card, or in a deals source that names the store (9to5Toys, Yahoo Shopping, Best Buy's Black Friday release, Target's Black Friday deals, TradingView/Benzinga). Each card says where its price was read and when. Prices change during Black Friday week — the store page is always the final word, so check the link before you buy.</p>
+  <p><strong>How the verdict works.</strong> NEW LOW means the lowest price ever seen for that product. STRONG DEAL is 40% or more off the usual price. GOOD DEAL is 20–39% off. ROUTINE SALE is under 20% off — a sale in name more than in price. Four deals on this board are routine on purpose: a finder that calls everything a bargain is not finding anything.</p>
+  <p>Nexro Deal Radar is an independent deal finder. Store names are used only to say where a deal lives; this site is not affiliated with any retailer.</p>
+</footer>
+</body>
+</html>
